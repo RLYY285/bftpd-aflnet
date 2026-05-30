@@ -1,0 +1,17 @@
+*.o
+*.d
+*.a
+*.so
+bftpd
+Makefile
+config.cache
+config.log
+config.status
+config.h
+autom4te.cache/
+mksources.finished
+*~
+*.swp
+*.tmp
+*.tar.gz
+*.zip
